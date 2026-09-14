@@ -75,7 +75,7 @@ export default function Resume() {
       title: "Humanoid Robotics",
       organization: "TypeScript, Docker, Next.js, C++",
       location: "",
-      date: "Aug. 2025 – Present",
+      date: "Aug. 2025 – May 2026",
       points: [
         "Collaborated on an open-source, 3D-printed humanoid robot platform designed for cost-effective general-purpose research applications",
         "Built robust software infrastructure with a 6-person subteam, including custom firmware, a minimal Linux OS with ROS2, and a GitHub-integrated CI/CD pipeline for streamlined deployment",
