@@ -41,9 +41,9 @@ Check out my resume and some of my projects, and feel free to reach out to me at
                         <span className="text-blue-600 dark:text-blue-300 text-sm">🎓</span>
                       </div>
                       <div>
-                        <div className="font-medium text-gray-900 dark:text-white text-sm">Master of Computer Science</div>
+                        <div className="font-medium text-gray-900 dark:text-white text-sm">M.S. in Computer Science</div>
                         <div className="text-gray-500 dark:text-gray-400 text-xs">Worcester Polytechnic Institute</div>
-                        <div className="text-gray-500 dark:text-gray-400 text-xs">2025-2027</div>
+                        <div className="text-gray-500 dark:text-gray-400 text-xs">GPA: 4.0 · 2026–2027</div>
                       </div>
                     </div>
                     <div className="flex items-start gap-3">
@@ -51,10 +51,9 @@ Check out my resume and some of my projects, and feel free to reach out to me at
                         <span className="text-green-600 dark:text-green-300 text-sm">🎓</span>
                       </div>
                       <div>
-                        <div className="font-medium text-gray-900 dark:text-white text-sm">Bachelor of Science</div>
-                        <div className="text-gray-600 dark:text-gray-300 text-xs">Computer Science</div>
+                        <div className="font-medium text-gray-900 dark:text-white text-sm">B.S. in Computer Science</div>
                         <div className="text-gray-500 dark:text-gray-400 text-xs">Worcester Polytechnic Institute</div>
-                        <div className="text-gray-500 dark:text-gray-400 text-xs">2023-2026</div>
+                        <div className="text-gray-500 dark:text-gray-400 text-xs">GPA: 3.97 · 2023–2026</div>
                       </div>
                     </div>
                   </div>
@@ -124,10 +123,10 @@ Check out my resume and some of my projects, and feel free to reach out to me at
                         Software Engineering Intern
                       </h3>
                       <div className="flex items-center gap-2 text-gray-600 dark:text-gray-300 text-sm mb-1">
-                        <span>Stealth Power</span>
-                        <a 
-                          href="https://www.linkedin.com/company/stealth-power/posts/?feedView=all" 
-                          target="_blank" 
+                        <span>New York Life</span>
+                        <a
+                          href="https://www.linkedin.com/company/new-york-life-insurance-company/"
+                          target="_blank"
                           rel="noopener noreferrer"
                           className="text-blue-600 hover:text-blue-700 transition-colors duration-200"
                         >
@@ -137,12 +136,46 @@ Check out my resume and some of my projects, and feel free to reach out to me at
                         </a>
                       </div>
                       <ul className="text-gray-600 dark:text-gray-300 text-sm mb-2 list-disc list-inside space-y-1">
-                        <li>Developed and maintained Stealth Power dashboard software, and created updated dashboard using Next.js and Auth0 authentication.</li>
-                        <li>Created dashboards which brought in 100,000+ customers and deals with two multi-billion dollar companies.</li>
+                        <li>Led a team of 5 interns to build a full-stack AI accessibility scanner that detects issues, creates Jira tickets, and generates AI coding-agent prompts; placed 2nd of 11 teams.</li>
+                        <li>Built a Copilot agent to automatically generate YAML API specs from a single prompt, cutting development time by 40x.</li>
                       </ul>
-                      <span className="text-xs text-gray-500 dark:text-gray-400">Summer 2025</span>
+                      <span className="text-xs text-gray-500 dark:text-gray-400">Summer 2026 · New York City, NY</span>
                     </div>
                   </div>
+                  <div className="flex items-start gap-4">
+                    <div className="w-3 h-3 bg-blue-500 rounded-full mt-2 flex-shrink-0"></div>
+                    <div>
+                      <h3 className="font-semibold text-gray-900 dark:text-white">
+                        Full Stack Developer
+                      </h3>
+                      <div className="flex items-center gap-2 text-gray-600 dark:text-gray-300 text-sm mb-1">
+                        <span>Stealth Power</span>
+                        <a
+                          href="https://www.linkedin.com/company/stealth-power/posts/?feedView=all"
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="text-blue-600 hover:text-blue-700 transition-colors duration-200"
+                        >
+                          <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                          </svg>
+                        </a>
+                      </div>
+                      <ul className="text-gray-600 dark:text-gray-300 text-sm mb-2 list-disc list-inside space-y-1">
+                        <li>Redesigned database indexing and querying, reducing dashboard latency from 11s to 10ms (1000× speedup).</li>
+                        <li>Headed development of a SaaS IoT analytics platform aggregating multi-source sensor data into customer dashboards.</li>
+                      </ul>
+                      <span className="text-xs text-gray-500 dark:text-gray-400">Aug. 2025 – May 2026 · Part Time, Remote</span>
+                    </div>
+                  </div>
+                </div>
+                <div className="mt-6 text-center">
+                  <Link
+                    href="/resume"
+                    className="text-blue-600 hover:text-blue-700 font-medium transition-colors duration-200"
+                  >
+                    View All Experience &rarr;
+                  </Link>
                 </div>
               </section>
 
@@ -154,16 +187,16 @@ Check out my resume and some of my projects, and feel free to reach out to me at
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="bg-gray-50 dark:bg-gray-700 rounded-lg p-6">
                     <h3 className="text-lg font-semibold text-gray-900 dark:text-white mb-2">
-                      Researchella
+                      Humanoid Robotics
                     </h3>
                     <p className="text-gray-600 dark:text-gray-300 text-sm mb-4">
-                      Full-stack web app for undergraduates to apply for research positions. Auth0 authentication, AWS hosting, and a modern React/Flask/Oracle stack.
+                      Open-source, 3D-printed humanoid robot platform with custom firmware, a ROS2 Linux OS, GitHub CI/CD, and a Dockerized Next.js driver station.
                     </p>
                     <div className="flex gap-2 flex-wrap">
-                      <span className="px-2 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 text-xs rounded">React</span>
-                      <span className="px-2 py-1 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 text-xs rounded">Flask</span>
-                      <span className="px-2 py-1 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 text-xs rounded">Oracle</span>
-                      <span className="px-2 py-1 bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-200 text-xs rounded">AWS</span>
+                      <span className="px-2 py-1 bg-blue-100 dark:bg-blue-900 text-blue-800 dark:text-blue-200 text-xs rounded">TypeScript</span>
+                      <span className="px-2 py-1 bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-200 text-xs rounded">Docker</span>
+                      <span className="px-2 py-1 bg-green-100 dark:bg-green-900 text-green-800 dark:text-green-200 text-xs rounded">Next.js</span>
+                      <span className="px-2 py-1 bg-orange-100 dark:bg-orange-900 text-orange-800 dark:text-orange-200 text-xs rounded">C++</span>
                     </div>
                   </div>
                   <div className="bg-gray-50 dark:bg-gray-700 rounded-lg p-6">

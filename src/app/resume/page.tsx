@@ -8,23 +8,18 @@ import CourseworkGrid from "../components/CourseworkGrid";
 export default function Resume() {
   const education = {
     school: "Worcester Polytechnic Institute",
-    degree: "Master of Computer Science, Bachelor of Science in Computer Science",
+    degree: "B.S./M.S. in Computer Science",
     location: "Worcester, MA",
     date: "Aug. 2023 – May 2027",
+    points: ["GPA: 3.97 Undergraduate, 4.0 Graduate"],
     courses: [
       "Graduate Algorithm Design and Analysis",
       "Graduate Artificial Intelligence",
       "Graduate Machine Learning",
-      "Object Oriented Design",
-      "Systems Programming",
-      "Database Systems",
-      "Advanced Database Systems",
+      "Graduate Software Security",
+      "Operating Systems",
       "Software Engineering",
-      "Introduction to Program Design",
-      "Discrete Mathematics",
-      "Algorithms",
-      "Advanced Linear Algebra",
-      "Introduction to Electrical and Computer Engineering",
+      "Advanced Database Systems",
       "Computer Graphics"
     ]
   };
@@ -32,81 +27,80 @@ export default function Resume() {
   const experiences = [
     {
       title: "Software Engineering Intern",
-      organization: "Stealth Power",
-      location: "Austin, TX",
-      date: "May 2025 – August 2025",
+      organization: "New York Life",
+      location: "New York City, NY",
+      date: "May 2026 – Aug. 2026",
       points: [
-        "Updated entire dashboard infrastructure to modern best practices, migrating from create-react-app to Next.js",
-        "Created dashboards to view and analyze 100,000+ systems",
-        "Integrated AI to allow users to ask queries in plain english, with custom React cards for visualization",
-        "Detected and patched three critical security vulnerabilities, and updated authentication to prevent future issues"
+        "Led a team of 5 interns to build a full-stack AI accessibility scanner that detects issues, creates Jira tickets, and generates AI coding-agent prompts; placed 2nd of 11 teams in the internal competition",
+        "Built a Copilot agent (prompt/context engineering, access management) to automatically generate YAML API specs from a single prompt, cutting development time by 40x"
       ]
     },
     {
-      title: "Algorithm Design and Analysis Teaching Assistant",
-      organization: "Worcester Polytechnic Institute",
-      location: "Worcester, MA",
-      date: "Aug. 2025 – Present",
+      title: "Full Stack Developer",
+      organization: "Stealth Power",
+      location: "Part Time, Remote",
+      date: "Aug. 2025 – May 2026",
       points: [
-        "Worked with professor to facilitate student engagement and learning",
-        "Created challenging homeworks and quizzes for PhD level graduate Algorithms course"
+        "Redesigned database indexing and querying, reducing dashboard latency from 11s to 10ms (1000× speedup)",
+        "Headed development of a SaaS IoT analytics platform aggregating multi-source sensor data into customer dashboards"
+      ]
+    },
+    {
+      title: "Software Engineering Intern",
+      organization: "Stealth Power",
+      location: "Austin, TX",
+      date: "May 2025 – Aug. 2025",
+      points: [
+        "Developed scalable IoT dashboards to analyze 100,000+ systems, enabling real-time operational visibility for clients",
+        "Detected and patched 3 critical security vulnerabilities, and overhauled authentication to enforce single-source-of-truth authorization via Auth0",
+        "Migrated legacy frontend to Next.js, enhancing performance and resolving 50+ potential security issues",
+        "Built an AI natural-language querying system to auto-generate DB queries and dynamic dashboards, enabling non-technical users to self-serve analytics"
       ]
     },
     {
       title: "Artificial Intelligence Researcher",
       organization: "Worcester Polytechnic Institute",
       location: "Worcester, MA",
-      date: "June 2024 – Aug. 2024",
+      date: "Jun. 2024 – Aug. 2024",
       points: [
-        "Collaborated with a team of grad students to create an AI chatbot for tutoring students in AP U.S. History",
-        "Used CLASS framework to provide feedback in a constructive manner, which was evaluated as 97% accurate",
-        "Created a RAG for knowledge base on top of pretrained Llama2, which together outperformed ChatGPT on test data",
-        "Gained experience in AI, research, algorithms, and large-scale collaborative projects"
+        "Developed an AI tutoring chatbot for AP U.S. History, improving student comprehension through interactive responses",
+        "Implemented a RAG pipeline on Llama 2, outperforming ChatGPT-3.5 on domain-specific accuracy benchmarks",
+        "Integrated the CLASS framework to generate structured feedback, achieving 97% accuracy on rubric-based tests"
       ]
     }
   ];
 
   const projects = [
     {
-      title: "Researchella",
-      organization: "Python, JS, Flask, Oracle, Bootstrap, React, Docker, AWS",
+      title: "Humanoid Robotics",
+      organization: "TypeScript, Docker, Next.js, C++",
       location: "",
-      date: "Feb. 2025 – March 2025",
+      date: "Aug. 2025 – Present",
       points: [
-        "Collaborated with a group of undergraduates to create a full-stack web application",
-        "Implemented Auth0 authentication, and hosted on AWS",
-        "Allowed undergraduate students to easily apply for research positions posted by faculty"
-      ]
-    },
-    {
-      title: "PostSmiles",
-      organization: "Python, Flask, Oracle, Bootstrap",
-      location: "",
-      date: "Jan. 2025 – Feb. 2025",
-      points: [
-        "Developed a simple social media web application to allow users to post things that made them smile",
-        "Uses JS, HTML, and CSS for the frontend with a Flask Python backend and Bootstrap for styling"
+        "Collaborated on an open-source, 3D-printed humanoid robot platform designed for cost-effective general-purpose research applications",
+        "Built robust software infrastructure with a 6-person subteam, including custom firmware, a minimal Linux OS with ROS2, and a GitHub-integrated CI/CD pipeline for streamlined deployment",
+        "Engineered a self-hosted, Dockerized Next.js driver station for seamless robot control and code deployment"
       ]
     },
     {
       title: "Snake AI",
-      organization: "Python, Machine Learning",
+      organization: "Python, Scikit-learn, Pandas, PyTorch, NumPy",
       location: "",
-      date: "Jan. 2025 – May. 2025",
+      date: "Jan. 2025 – May 2025",
       points: [
-        "Collaborated with other grad students to train and evaluate a Snake machine learning model",
-        "Aggregated data from 20+ skilled players into a database to train a convolutional neural network, and compared its performance to a reinforcement learning model we created",
-        "Final model consistently outperformed human players"
+        "Worked with other grad students to train and evaluate a Snake machine learning model",
+        "Aggregated data from 20+ players to train a convolutional neural network, and created a reinforcement learning model",
+        "Final model consistently outperformed strong human players"
       ]
     },
     {
       title: "Logisim Microprocessor",
-      organization: "Logisim, Python, Assembly, Machine Code",
+      organization: "Assembly, Logisim, Python",
       location: "",
-      date: "Jan. 2023 – May. 2023",
+      date: "Jan. 2023 – May 2023",
       points: [
-        "Designed, simulated, and programmed a pipelined microprocessor.",
-        "Used Logisim to create from transistor level, and used custom Python script to convert readable Assembly to circuit-level code."
+        "Designed, simulated, and programmed a pipelined microprocessor",
+        "Constructed a transistor-level processor in Logisim with a custom Python toolchain for Assembly-to-circuit conversion"
       ]
     }
   ];
@@ -114,19 +108,19 @@ export default function Resume() {
   const skills = [
     {
       category: "Languages",
-      skills: ["Python", "Java", "C/C++", "JavaScript", "TypeScript", "HTML/CSS", "MATLAB", "Assembly", "SQL", "React", "R"]
+      skills: ["C/C++", "Python", "Java", "JavaScript", "TypeScript", "HTML/CSS", "SQL", "R"]
     },
     {
       category: "Frameworks",
-      skills: ["React", "Node.js", "Flask", "JUnit", "Next.js", "Express.js"]
+      skills: ["React", "Node.js", "Flask", "Next.js"]
     },
     {
-      category: "Developer Tools",
-      skills: ["GitHub", "LaTeX", "KiCad", "Oracle", "VS Code", "IntelliJ", "Cursor", "WebStorm"]
+      category: "Developer/AI Tools",
+      skills: ["AWS (EC2, S3, CloudWatch)", "GitHub", "LaTeX", "Jira", "Codex", "Claude Code"]
     },
     {
       category: "Libraries",
-      skills: ["Pandas", "NumPy", "Matplotlib", "PyTorch", "SciKit-learn", "TensorFlow", "OpenCV"]
+      skills: ["Pandas", "NumPy", "Matplotlib", "PyTorch", "scikit-learn", "TensorFlow", "OpenCV"]
     }
   ];
 
@@ -151,7 +145,7 @@ export default function Resume() {
             organization={education.school}
             location={education.location}
             date={education.date}
-            points={[]}
+            points={education.points}
             delay={0.2}
           >
             <div className="coursework-container">
@@ -199,4 +193,4 @@ export default function Resume() {
       </ResumeSection>
     </div>
   );
-} 
+}

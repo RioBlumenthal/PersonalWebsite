@@ -172,7 +172,7 @@ export default function Games() {
                         {i === 4 ? '♛' : ''}
                       </div>
                     ))}
-                  </div>
+                  </div>  
                 </div>
                 <div className="flex-1">
                   <h3 className="text-lg font-bold text-gray-900 dark:text-white mb-2 group-hover:text-[#89cff0] dark:group-hover:text-[#0077b6] transition-colors">
